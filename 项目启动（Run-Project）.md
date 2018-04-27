@@ -10,7 +10,7 @@
 
 |--`server/webpack-dev-proxy.js`，代理请求
 
-|--`server/node-proxy.js`，代理配置文件
+|--`server/proxy-config.js`，代理配置文件
 
 配置代理后，可以将前端发送的指定请求代理到指定的服务器上，解决开发环境下的跨域问题
 
